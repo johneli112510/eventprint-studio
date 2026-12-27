@@ -1,0 +1,33 @@
+EventPrint Studio 0.2.0 • Operator guide
+
+FIRST SHEET
+1. Name the event. Choose SELPHY 100 x 148 mm or standard 4 x 6 inch paper.
+2. Click 2 x 6 and Try sample photos, or import photos. Each strip is 50 x 148 mm
+   on SELPHY stock. For a three-photo strip, add a matching transparent PNG
+   frame before importing. Each separate opening gets a slot. Click Repeat to
+   copy the selected strip to the other half. Changing layout removes the frame.
+3. Click a slot then a thumbnail. Drag on the preview to pan within available
+   excess image area. Zoom in for more movement. Fit can leave white bands.
+   Auto fill replaces slot edits with the first eligible photos in tray order.
+4. Hold excludes a photo from auto fill and blocks new print jobs using it.
+   Approve all also releases held photos. Review before using it. Export JPG
+   allows unapproved proofs. Guides, if enabled, are included in output.
+5. Queue sheet freezes an approved sheet. Print sheet also queues it. Later
+   edits or holds do not affect snapshots. Use Print queue for copies,
+   reprints and manual completion. Cancelling a dialog leaves the job queued.
+6. Choose the CP1500 and matching paper/orientation in the print dialog.
+   Disable headers and footers. Start with 100% scale and no margins. Check
+   preview for clipping. Print one test sheet and measure before event use.
+   The JPEG pixel dimensions target 300 ppi. Select paper size explicitly.
+
+STORAGE
+One active session per browser storage context. Event name is a label.
+Wait for Saved locally before closing. Local storage can be unavailable or
+cleared. Keep originals separately. Use small batches because decoded photos
+remain in memory. Clear tray and delete snapshots separately after an event.
+Folder import includes subfolders. Watch folder polls top-level files every
+five seconds while open. Re-select after restarting. Browser permissions apply.
+Use a tethering utility that already saves JPGs into a local folder for DSLR work.
+
+
+On a phone, switch between Photos, Preview and Print setup. Select a slot in Preview before choosing a thumbnail in Photos. Use the zoom slider in Print setup.
