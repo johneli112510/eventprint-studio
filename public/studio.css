@@ -51,3 +51,22 @@ main{height:calc(100vh - 194px);height:calc(100dvh - 194px);min-height:410px}
 #dims{font-size:11px}nav{gap:5px}footer #status{display:none}#welcome svg{max-height:16vh}#welcome button{font-size:12px;padding:9px}#welcome p{margin-bottom:10px}#toast{bottom:46px}
 }
 }
+@media screen{
+.libraryActions{margin:9px 0}
+#manager{width:680px;max-width:95vw;padding:23px;max-height:86vh}
+#manager input{flex:1;min-width:40px}
+#manager .row[hidden]{display:none}
+#entries{display:grid;gap:10px}
+#feedback{font-size:13px;color:#076856}
+.entry{padding:10px;border:1px solid var(--edge);border-radius:12px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.entry.current{background:#f0faf7;border-color:#6dc6ae}
+.entry img,.monogram{width:60px;height:60px;border-radius:7px;object-fit:cover}
+.entry img.frameArt{object-fit:contain;background:repeating-conic-gradient(#e2e6ec 0% 25%,white 0% 50%) 0/12px 12px}
+.monogram{display:grid;place-items:center;font-weight:700;background:#dfebf3;color:#395975;font-size:20px}
+.details{flex:1;min-width:128px;overflow-wrap:anywhere}.details strong{display:block}.details small{display:block}
+.entry .row{flex-wrap:wrap;gap:6px}.entry .danger{color:#ac2c3b}
+body.loading{pointer-events:none;opacity:.7}
+@media(max-width:950px){header{gap:5px}header button{padding:8px;font-size:12px}#eventName{width:110px!important}}
+@media(max-width:740px){#events{margin-left:auto}#install{margin-left:0}#manager{padding:14px}#createRow{flex-wrap:wrap}#createRow input{flex-basis:100%}header b{font-size:14px}#eventName{width:60px!important}header svg{width:23px}}
+@media(max-width:385px){header b em{display:none}#queue,#add{font-size:11px;padding:8px 5px}}
+}

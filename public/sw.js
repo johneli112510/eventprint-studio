@@ -1,5 +1,5 @@
-const version='eventprint-studio-0.2.0'
-const files=['./','./index.html','./studio.css','./install.js','./manifest.webmanifest','./icon-192.png','./icon-512.png','./maskable.png']
+const version='eventprint-studio-0.3.0'
+const files=['./','./index.html','./studio.css','./install.js','./projects.js','./manifest.webmanifest','./icon-192.png','./icon-512.png','./maskable.png']
 self.addEventListener('install',event=>event.waitUntil(caches.open(version).then(cache=>cache.addAll(files))))
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
  for(const key of await caches.keys())if(key.startsWith('eventprint-studio-')&&key!==version)await caches.delete(key)
